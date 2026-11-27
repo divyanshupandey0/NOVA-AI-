@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">NOVA</string>
+    <string name="nova_tagline">Personal AI Voice Assistant</string>
+    <string name="accessibility_service_label">NOVA Voice Automation</string>
+    <string name="accessibility_service_description">Optional user-consented assistant helper for voice-triggered navigation, scrolling, text input, and visible UI element interaction.</string>
+    <string name="notification_listener_label">NOVA Notification Reader</string>
+    <string name="screen_capture_channel_name">Screen Analysis</string>
+    <string name="screen_capture_notification_title">NOVA Screen Sharing Active</string>
+    <string name="screen_capture_notification_text">Tap Stop anytime to end screen capture.</string>
+    <string name="reminder_channel_name">NOVA Reminders</string>
+</resources>

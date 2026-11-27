@@ -1,0 +1,6 @@
+{
+  "name": "NOVA",
+  "description": "Personal AI voice and multimodal Android assistant with live voice, offline speech recognition, camera vision, screen analysis, and device automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
